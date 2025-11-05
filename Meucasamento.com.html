@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rafael & Jennefer - Casamento</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#presenca">Presença</a></li>
+        <li><a href="#presente">Presente</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="centered-section">
+      <h1 class="names">Rafael <span class="italic">and</span> Jennefer</h1>
+      <p class="sub-title">Felizes para sempre</p>
+      <p class="date">28 de novembro de 2026</p>
+      
+      <div id="countdown">
+        <div><span id="days">0</span>dias</div>
+        <div><span id="hours">0</span>horas</div>
+        <div><span id="minutes">0</span>minutos</div>
+        <div><span id="seconds">0</span>segundos</div>
+      </div>
+    </section>
+
+    <section id="sobre" class="content-section">
+      <h2>Sobre Nós</h2>
+      <p>
+        Nos conhecemos ainda na escola, quando tudo parecia simples e leve. Com o passar dos dias, descobrimos que aquela convivência cotidiana trazia um brilho especial aos nossos olhos. Cada conversa, cada sorriso trocado, se tornava o momento mais esperado do dia. Havia algo diferente ali, um sentimento que crescia de forma suave, porém intensa.
+      </p>
+      <p>
+        Aos poucos, percebemos que não se tratava apenas de uma admiração passageira ou de uma paixão comum. Era algo maior, profundo e verdadeiro. Era como se nossos caminhos tivessem sido cuidadosamente guiados, entrelaçados por um propósito maior. E então compreendemos: não foi obra do acaso. Foi Deus quem nos uniu.
+      </p>
+      <h3>Cerimônia</h3>
+      <p><strong>Data:</strong> 28 de novembro de 2026</p>
+      <p><strong>Hora:</strong> 16:00</p>
+      <p><strong>Local:</strong> Rua Benedito Alexandre Ribeiro, 234, Igreja - Jardim Paviotti, Monte Mor - SP, 13197-650</p>
+
+      <h3>Festa</h3>
+      <p><strong>Hora:</strong> 18:00</p>
+      <p><strong>Local:</strong> Meu Cantinho - Estrada João Lirani, 875, Chácara - Chácaras Meu Cantinho, Monte Mor - SP, 13199-364</p>
+    </section>
+
+    <section id="presenca" class="content-section">
+      <h2>Confirme Sua Presença</h2>
+      <form id="rsvp-form">
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" required />
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" required />
+
+        <label for="convidados">Número de Convidados:</label>
+        <input type="number" id="convidados" min="1" required />
+
+        <button type="submit">Marcar Presença</button>
+      </form>
+      <p id="mensagem"></p>
+      <div id="confetes"></div>
+    </section>
+
+    <section id="presente" class="content-section">
+      <h2>Detalhes</h2>
+      <p><strong>Pix para presentes:</strong> 492.942.668-50</p>
+      <p><strong>Endereço de contato:</strong> Assembleia De Deus Ministério De Perus</p>
+      <h3>Lista de Presentes</h3>
+      <ul>
+        <li><a href="#">Lista na Amazon</a></li>
+        <li>Contribuição para a lua de mel: Pix 492.942.668-50</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Feito com amor por Rafael e Jennefer.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
